@@ -1,0 +1,59 @@
+{
+  "dataset": "yelp2018",
+  "n_users": 31668,
+  "n_items": 38048,
+  "n_train": 1237259,
+  "n_sub": 1111874,
+  "n_val": 125385,
+  "n_test": 324147,
+  "n_total": 1561406,
+  "density": 0.0012958757851778645,
+  "user_deg_mean": 39.0696907043457,
+  "user_deg_median": 25.0,
+  "user_deg_min": 16,
+  "user_deg_max": 1848,
+  "item_deg_mean": 32.51837158203125,
+  "item_deg_median": 17.0,
+  "item_deg_min": 1,
+  "item_deg_max": 1258,
+  "user_groups_G3": {
+    "0": {
+      "count": 10556,
+      "min_deg": 16,
+      "max_deg": 20,
+      "mean_deg": 17.62220573425293
+    },
+    "1": {
+      "count": 10556,
+      "min_deg": 20,
+      "max_deg": 34,
+      "mean_deg": 25.958791732788086
+    },
+    "2": {
+      "count": 10556,
+      "min_deg": 34,
+      "max_deg": 1848,
+      "mean_deg": 73.62808227539062
+    }
+  },
+  "item_groups_G3": {
+    "0": {
+      "count": 12683,
+      "min_deg": 1,
+      "max_deg": 12,
+      "mean_deg": 8.866829872131348
+    },
+    "1": {
+      "count": 12683,
+      "min_deg": 12,
+      "max_deg": 26,
+      "mean_deg": 17.67279052734375
+    },
+    "2": {
+      "count": 12682,
+      "min_deg": 26,
+      "max_deg": 1258,
+      "mean_deg": 71.0185317993164
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "dataset": "gowalla",
+  "n_users": 29858,
+  "n_items": 40981,
+  "n_train": 810128,
+  "n_sub": 728432,
+  "n_val": 81696,
+  "n_test": 217242,
+  "n_total": 1027370,
+  "density": 0.0008396216228570437,
+  "user_deg_mean": 27.132694244384766,
+  "user_deg_median": 16.0,
+  "user_deg_min": 8,
+  "user_deg_max": 811,
+  "item_deg_mean": 19.768381118774414,
+  "item_deg_median": 12.0,
+  "item_deg_min": 1,
+  "item_deg_max": 1415,
+  "user_groups_G3": {
+    "0": {
+      "count": 9953,
+      "min_deg": 8,
+      "max_deg": 12,
+      "mean_deg": 9.379081726074219
+    },
+    "1": {
+      "count": 9953,
+      "min_deg": 12,
+      "max_deg": 23,
+      "mean_deg": 16.3617000579834
+    },
+    "2": {
+      "count": 9952,
+      "min_deg": 23,
+      "max_deg": 811,
+      "mean_deg": 55.6601676940918
+    }
+  },
+  "item_groups_G3": {
+    "0": {
+      "count": 13661,
+      "min_deg": 1,
+      "max_deg": 10,
+      "mean_deg": 8.210745811462402
+    },
+    "1": {
+      "count": 13660,
+      "min_deg": 10,
+      "max_deg": 16,
+      "mean_deg": 12.309224128723145
+    },
+    "2": {
+      "count": 13660,
+      "min_deg": 16,
+      "max_deg": 1415,
+      "mean_deg": 38.78601837158203
+    }
+  }
+}

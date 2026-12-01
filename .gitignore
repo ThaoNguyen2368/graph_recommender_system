@@ -4,10 +4,11 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Large raw/processed datasets & cloned external repos
-graph-filter-recsys/data/raw/
-graph-filter-recsys/data/processed/
+# Cloned external repos & oversized (>100 MB) ML-20M raw files (GitHub hard limit is 100 MB/file)
 graph-filter-recsys/external/
+graph-filter-recsys/data/raw/ml-20m/ml-20m.zip
+graph-filter-recsys/data/raw/ml-20m/ml-20m/ratings.csv
+graph-filter-recsys/data/raw/ml-20m/ml-20m/genome-scores.csv
 
 # Large per-user numpy arrays & logs (keep JSONs, tables, figures, milestone notes)
 graph-filter-recsys/results/*.npy

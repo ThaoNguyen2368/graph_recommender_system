@@ -1,0 +1,59 @@
+{
+  "dataset": "amazon-book",
+  "n_users": 52643,
+  "n_items": 91599,
+  "n_train": 2380730,
+  "n_sub": 2140133,
+  "n_val": 240597,
+  "n_test": 603378,
+  "n_total": 2984108,
+  "density": 0.0006188468344849981,
+  "user_deg_mean": 45.224056243896484,
+  "user_deg_median": 26.0,
+  "user_deg_min": 16,
+  "user_deg_max": 10682,
+  "item_deg_mean": 25.990785598754883,
+  "item_deg_median": 15.0,
+  "item_deg_min": 1,
+  "item_deg_max": 1741,
+  "user_groups_G3": {
+    "0": {
+      "count": 17548,
+      "min_deg": 16,
+      "max_deg": 21,
+      "mean_deg": 17.752164840698242
+    },
+    "1": {
+      "count": 17548,
+      "min_deg": 21,
+      "max_deg": 36,
+      "mean_deg": 27.129188537597656
+    },
+    "2": {
+      "count": 17547,
+      "min_deg": 36,
+      "max_deg": 10682,
+      "mean_deg": 90.79341125488281
+    }
+  },
+  "item_groups_G3": {
+    "0": {
+      "count": 30533,
+      "min_deg": 1,
+      "max_deg": 11,
+      "mean_deg": 8.298005104064941
+    },
+    "1": {
+      "count": 30533,
+      "min_deg": 11,
+      "max_deg": 22,
+      "mean_deg": 15.745619773864746
+    },
+    "2": {
+      "count": 30533,
+      "min_deg": 22,
+      "max_deg": 1741,
+      "mean_deg": 53.928733825683594
+    }
+  }
+}
