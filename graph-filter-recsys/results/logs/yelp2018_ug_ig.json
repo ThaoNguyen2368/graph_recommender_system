@@ -1,0 +1,9 @@
+{
+  "dataset": "yelp2018",
+  "method": "ug_ig",
+  "device": "cuda",
+  "wall_sec": 23.265995977446437,
+  "rss_gb": 1.1072158813476562,
+  "timestamp": "2026-11-30 11:00:01",
+  "git_hash": "nogit"
+}

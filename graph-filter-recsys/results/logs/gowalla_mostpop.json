@@ -1,0 +1,9 @@
+{
+  "dataset": "gowalla",
+  "method": "mostpop",
+  "device": "cpu",
+  "wall_sec": 17.999452367424965,
+  "rss_gb": 0.5975532531738281,
+  "timestamp": "2026-11-29 18:53:19",
+  "git_hash": "nogit"
+}

@@ -1,0 +1,26 @@
+{
+  "gowalla": {
+    "val_gain_ndcg": 0.002221232402878336,
+    "val_bootstrap_se": 0.0002809587503881558,
+    "selected": "UG",
+    "test_Recall@20": 0.1789100263513887,
+    "test_NDCG@20": 0.14420465967838467,
+    "test_TailCov@20": 0.6650318424712686
+  },
+  "yelp2018": {
+    "val_gain_ndcg": 0.0012351046342936477,
+    "val_bootstrap_se": 0.00018522947764284232,
+    "selected": "UG",
+    "test_Recall@20": 0.06875340445162152,
+    "test_NDCG@20": 0.056962847772447596,
+    "test_TailCov@20": 0.5214066072695734
+  },
+  "amazon-book": {
+    "val_gain_ndcg": 0.0002468556480520221,
+    "val_bootstrap_se": 0.00016272891924321047,
+    "selected": "UG",
+    "test_Recall@20": 0.07034907628757862,
+    "test_NDCG@20": 0.05771851043807965,
+    "test_TailCov@20": 0.6724855074837062
+  }
+}

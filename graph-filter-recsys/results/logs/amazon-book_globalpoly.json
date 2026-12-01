@@ -1,0 +1,9 @@
+{
+  "dataset": "amazon-book",
+  "method": "globalpoly",
+  "device": "cuda",
+  "wall_sec": 123.8809265717864,
+  "rss_gb": 0.9661712646484375,
+  "timestamp": "2026-11-30 16:30:14",
+  "git_hash": "nogit"
+}

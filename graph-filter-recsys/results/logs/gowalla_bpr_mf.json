@@ -1,0 +1,9 @@
+{
+  "dataset": "gowalla",
+  "method": "bpr_mf",
+  "device": "cuda",
+  "wall_sec": 847.4951962102205,
+  "rss_gb": 1.1325416564941406,
+  "timestamp": "2026-11-30 07:30:31",
+  "git_hash": "nogit"
+}

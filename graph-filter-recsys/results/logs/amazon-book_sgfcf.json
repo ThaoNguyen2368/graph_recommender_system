@@ -1,0 +1,9 @@
+{
+  "dataset": "amazon-book",
+  "method": "sgfcf",
+  "device": "cuda",
+  "wall_sec": 3761.2157412897795,
+  "rss_gb": 0.6746711730957031,
+  "timestamp": "2026-12-01 05:26:01",
+  "git_hash": "nogit"
+}

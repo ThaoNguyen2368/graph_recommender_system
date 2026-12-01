@@ -1,0 +1,238 @@
+{
+  "gowalla": {
+    "dataset": "gowalla",
+    "n_users": 29858,
+    "n_items": 40981,
+    "n_train": 810128,
+    "n_sub": 728432,
+    "n_val": 81696,
+    "n_test": 217242,
+    "n_total": 1027370,
+    "density": 0.0008396216228570437,
+    "user_deg_mean": 27.132694244384766,
+    "user_deg_median": 16.0,
+    "user_deg_min": 8,
+    "user_deg_max": 811,
+    "item_deg_mean": 19.768381118774414,
+    "item_deg_median": 12.0,
+    "item_deg_min": 1,
+    "item_deg_max": 1415,
+    "user_groups_G3": {
+      "0": {
+        "count": 9953,
+        "min_deg": 8,
+        "max_deg": 12,
+        "mean_deg": 9.379081726074219
+      },
+      "1": {
+        "count": 9953,
+        "min_deg": 12,
+        "max_deg": 23,
+        "mean_deg": 16.3617000579834
+      },
+      "2": {
+        "count": 9952,
+        "min_deg": 23,
+        "max_deg": 811,
+        "mean_deg": 55.6601676940918
+      }
+    },
+    "item_groups_G3": {
+      "0": {
+        "count": 13661,
+        "min_deg": 1,
+        "max_deg": 10,
+        "mean_deg": 8.210745811462402
+      },
+      "1": {
+        "count": 13660,
+        "min_deg": 10,
+        "max_deg": 16,
+        "mean_deg": 12.309224128723145
+      },
+      "2": {
+        "count": 13660,
+        "min_deg": 16,
+        "max_deg": 1415,
+        "mean_deg": 38.78601837158203
+      }
+    }
+  },
+  "yelp2018": {
+    "dataset": "yelp2018",
+    "n_users": 31668,
+    "n_items": 38048,
+    "n_train": 1237259,
+    "n_sub": 1111874,
+    "n_val": 125385,
+    "n_test": 324147,
+    "n_total": 1561406,
+    "density": 0.0012958757851778645,
+    "user_deg_mean": 39.0696907043457,
+    "user_deg_median": 25.0,
+    "user_deg_min": 16,
+    "user_deg_max": 1848,
+    "item_deg_mean": 32.51837158203125,
+    "item_deg_median": 17.0,
+    "item_deg_min": 1,
+    "item_deg_max": 1258,
+    "user_groups_G3": {
+      "0": {
+        "count": 10556,
+        "min_deg": 16,
+        "max_deg": 20,
+        "mean_deg": 17.62220573425293
+      },
+      "1": {
+        "count": 10556,
+        "min_deg": 20,
+        "max_deg": 34,
+        "mean_deg": 25.958791732788086
+      },
+      "2": {
+        "count": 10556,
+        "min_deg": 34,
+        "max_deg": 1848,
+        "mean_deg": 73.62808227539062
+      }
+    },
+    "item_groups_G3": {
+      "0": {
+        "count": 12683,
+        "min_deg": 1,
+        "max_deg": 12,
+        "mean_deg": 8.866829872131348
+      },
+      "1": {
+        "count": 12683,
+        "min_deg": 12,
+        "max_deg": 26,
+        "mean_deg": 17.67279052734375
+      },
+      "2": {
+        "count": 12682,
+        "min_deg": 26,
+        "max_deg": 1258,
+        "mean_deg": 71.0185317993164
+      }
+    }
+  },
+  "amazon-book": {
+    "dataset": "amazon-book",
+    "n_users": 52643,
+    "n_items": 91599,
+    "n_train": 2380730,
+    "n_sub": 2140133,
+    "n_val": 240597,
+    "n_test": 603378,
+    "n_total": 2984108,
+    "density": 0.0006188468344849981,
+    "user_deg_mean": 45.224056243896484,
+    "user_deg_median": 26.0,
+    "user_deg_min": 16,
+    "user_deg_max": 10682,
+    "item_deg_mean": 25.990785598754883,
+    "item_deg_median": 15.0,
+    "item_deg_min": 1,
+    "item_deg_max": 1741,
+    "user_groups_G3": {
+      "0": {
+        "count": 17548,
+        "min_deg": 16,
+        "max_deg": 21,
+        "mean_deg": 17.752164840698242
+      },
+      "1": {
+        "count": 17548,
+        "min_deg": 21,
+        "max_deg": 36,
+        "mean_deg": 27.129188537597656
+      },
+      "2": {
+        "count": 17547,
+        "min_deg": 36,
+        "max_deg": 10682,
+        "mean_deg": 90.79341125488281
+      }
+    },
+    "item_groups_G3": {
+      "0": {
+        "count": 30533,
+        "min_deg": 1,
+        "max_deg": 11,
+        "mean_deg": 8.298005104064941
+      },
+      "1": {
+        "count": 30533,
+        "min_deg": 11,
+        "max_deg": 22,
+        "mean_deg": 15.745619773864746
+      },
+      "2": {
+        "count": 30533,
+        "min_deg": 22,
+        "max_deg": 1741,
+        "mean_deg": 53.928733825683594
+      }
+    }
+  },
+  "ml-20m": {
+    "dataset": "ml-20m",
+    "n_users": 129757,
+    "n_items": 11508,
+    "n_train": 7930056,
+    "n_sub": 7137588,
+    "n_val": 792468,
+    "n_test": 1981823,
+    "n_total": 9911879,
+    "density": 0.006637818030537009,
+    "user_deg_mean": 61.11466979980469,
+    "user_deg_median": 33.0,
+    "user_deg_min": 8,
+    "user_deg_max": 2498,
+    "item_deg_mean": 689.0906982421875,
+    "item_deg_median": 78.0,
+    "item_deg_min": 4,
+    "item_deg_max": 43716,
+    "user_groups_G3": {
+      "0": {
+        "count": 43253,
+        "min_deg": 8,
+        "max_deg": 21,
+        "mean_deg": 13.988763809204102
+      },
+      "1": {
+        "count": 43252,
+        "min_deg": 21,
+        "max_deg": 54,
+        "mean_deg": 34.14036178588867
+      },
+      "2": {
+        "count": 43252,
+        "min_deg": 54,
+        "max_deg": 2498,
+        "mean_deg": 135.21597290039062
+      }
+    },
+    "item_groups_G3": {
+      "0": {
+        "count": 3836,
+        "min_deg": 4,
+        "max_deg": 35,
+        "mean_deg": 17.472366333007812
+      },
+      "1": {
+        "count": 3836,
+        "min_deg": 35,
+        "max_deg": 198,
+        "mean_deg": 90.45098876953125
+      },
+      "2": {
+        "count": 3836,
+        "min_deg": 198,
+        "max_deg": 43716,
+        "mean_deg": 1959.3487548828125
+      }
+    }
+  }
+}

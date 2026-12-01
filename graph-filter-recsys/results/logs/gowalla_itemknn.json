@@ -1,0 +1,9 @@
+{
+  "dataset": "gowalla",
+  "method": "itemknn",
+  "device": "cpu",
+  "wall_sec": 86.17280340194702,
+  "rss_gb": 0.7192039489746094,
+  "timestamp": "2026-11-30 03:09:39",
+  "git_hash": "nogit"
+}

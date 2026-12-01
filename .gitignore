@@ -1,0 +1,17 @@
+# Conda / Python environment (do not push)
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large raw/processed datasets & cloned external repos
+graph-filter-recsys/data/raw/
+graph-filter-recsys/data/processed/
+graph-filter-recsys/external/
+
+# Large per-user numpy arrays & logs (keep JSONs, tables, figures, milestone notes)
+graph-filter-recsys/results/*.npy
+graph-filter-recsys/results/logs/*.log
+*.zip
+*.part
+

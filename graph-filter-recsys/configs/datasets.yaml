@@ -1,0 +1,26 @@
+datasets:
+  gowalla:
+    type: lightgcn_txt
+    url_base: https://raw.githubusercontent.com/gusye1234/LightGCN-PyTorch/master/data/gowalla
+    expected_users: 29858
+    expected_items: 40981
+    expected_interactions: 1027370
+  yelp2018:
+    type: lightgcn_txt
+    url_base: https://raw.githubusercontent.com/gusye1234/LightGCN-PyTorch/master/data/yelp2018
+    expected_users: 31668
+    expected_items: 38048
+    expected_interactions: 1561406
+  amazon-book:
+    type: lightgcn_txt
+    url_base: https://raw.githubusercontent.com/gusye1234/LightGCN-PyTorch/master/data/amazon-book
+    expected_users: 52643
+    expected_items: 91599
+    expected_interactions: 2984108
+  ml-20m:
+    type: movielens_20m
+    url: https://files.grouplens.org/datasets/movielens/ml-20m.zip
+    k_core: 10
+    rating_threshold: 4.0
+    test_frac: 0.2
+

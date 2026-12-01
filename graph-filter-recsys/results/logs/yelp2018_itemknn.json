@@ -1,0 +1,9 @@
+{
+  "dataset": "yelp2018",
+  "method": "itemknn",
+  "device": "cpu",
+  "wall_sec": 96.1905937679112,
+  "rss_gb": 0.6935882568359375,
+  "timestamp": "2026-11-30 03:11:18",
+  "git_hash": "nogit"
+}

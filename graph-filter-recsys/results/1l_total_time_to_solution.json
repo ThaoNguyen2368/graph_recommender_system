@@ -1,0 +1,156 @@
+{
+  "gowalla": {
+    "tune_sec": 563.1218098625541,
+    "globalpoly": {
+      "tune_sec": 563.1218098625541,
+      "fit_eval_sec": 22.88253197260201,
+      "total_time_to_solution_sec": 586.0043418351561
+    },
+    "ug": {
+      "tune_sec": 563.1218098625541,
+      "fit_eval_sec": 20.54418485611677,
+      "total_time_to_solution_sec": 583.6659947186708
+    },
+    "ig": {
+      "tune_sec": 563.1218098625541,
+      "fit_eval_sec": 21.063819324597716,
+      "total_time_to_solution_sec": 584.1856291871518
+    },
+    "ug_ig": {
+      "tune_sec": 563.1218098625541,
+      "fit_eval_sec": 20.706860115751624,
+      "total_time_to_solution_sec": 583.8286699783057
+    },
+    "gfcf": {
+      "total_time_to_solution_sec": 468.95369533263147
+    },
+    "turbocf": {
+      "total_time_to_solution_sec": 1672.7016099262983
+    },
+    "chebycf": {
+      "total_time_to_solution_sec": 206.46229777298868
+    },
+    "sgfcf": {
+      "total_time_to_solution_sec": 562.1674173865467
+    },
+    "lightgcn": {
+      "time_to_best_sec": 216.82634421624243,
+      "retrain_full_sec": null,
+      "total_time_to_solution_sec": 216.82634421624243
+    }
+  },
+  "yelp2018": {
+    "tune_sec": 137.62001165933907,
+    "globalpoly": {
+      "tune_sec": 137.62001165933907,
+      "fit_eval_sec": 22.24495063535869,
+      "total_time_to_solution_sec": 159.86496229469776
+    },
+    "ug": {
+      "tune_sec": 137.62001165933907,
+      "fit_eval_sec": 22.683701686561108,
+      "total_time_to_solution_sec": 160.30371334590018
+    },
+    "ig": {
+      "tune_sec": 137.62001165933907,
+      "fit_eval_sec": 22.23402228578925,
+      "total_time_to_solution_sec": 159.85403394512832
+    },
+    "ug_ig": {
+      "tune_sec": 137.62001165933907,
+      "fit_eval_sec": 23.11523760855198,
+      "total_time_to_solution_sec": 160.73524926789105
+    },
+    "gfcf": {
+      "total_time_to_solution_sec": 159.56846279464662
+    },
+    "turbocf": {
+      "total_time_to_solution_sec": 1603.6313188467175
+    },
+    "chebycf": {
+      "total_time_to_solution_sec": 278.43892035633326
+    },
+    "sgfcf": {
+      "total_time_to_solution_sec": 1021.9006663989276
+    },
+    "lightgcn": {
+      "time_to_best_sec": 157.6101071741432,
+      "retrain_full_sec": null,
+      "total_time_to_solution_sec": 157.6101071741432
+    }
+  },
+  "amazon-book": {
+    "tune_sec": 482.3045974858105,
+    "globalpoly": {
+      "tune_sec": 482.3045974858105,
+      "fit_eval_sec": 123.66701811179519,
+      "total_time_to_solution_sec": 605.9716155976057
+    },
+    "ug": {
+      "tune_sec": 482.3045974858105,
+      "fit_eval_sec": 123.62864785268903,
+      "total_time_to_solution_sec": 605.9332453384995
+    },
+    "ig": {
+      "tune_sec": 482.3045974858105,
+      "fit_eval_sec": 114.880535768345,
+      "total_time_to_solution_sec": 597.1851332541555
+    },
+    "ug_ig": {
+      "tune_sec": 482.3045974858105,
+      "fit_eval_sec": 117.17613044939935,
+      "total_time_to_solution_sec": 599.4807279352099
+    },
+    "gfcf": {
+      "total_time_to_solution_sec": 683.1257841195911
+    },
+    "turbocf": {
+      "total_time_to_solution_sec": 241.12387989647686
+    },
+    "chebycf": {
+      "total_time_to_solution_sec": 1241.9936548676342
+    },
+    "sgfcf": {
+      "total_time_to_solution_sec": 3760.972386151552
+    },
+    "lightgcn": {
+      "time_to_best_sec": 1640.949501015246,
+      "retrain_full_sec": 1807.2005191911012,
+      "total_time_to_solution_sec": 3448.150020206347
+    }
+  },
+  "ml-20m": {
+    "tune_sec": 1548.9009527489543,
+    "globalpoly": {
+      "tune_sec": 1548.9009527489543,
+      "fit_eval_sec": 107.39701672457159,
+      "total_time_to_solution_sec": 1656.2979694735259
+    },
+    "ug": {
+      "tune_sec": 1548.9009527489543,
+      "fit_eval_sec": 100.17368696257472,
+      "total_time_to_solution_sec": 1649.074639711529
+    },
+    "ig": {
+      "tune_sec": 1548.9009527489543,
+      "fit_eval_sec": 93.94274878501892,
+      "total_time_to_solution_sec": 1642.8437015339732
+    },
+    "ug_ig": {
+      "tune_sec": 1548.9009527489543,
+      "fit_eval_sec": 107.7772782240063,
+      "total_time_to_solution_sec": 1656.6782309729606
+    },
+    "gfcf": {
+      "total_time_to_solution_sec": 501.864052798599
+    },
+    "chebycf": {
+      "total_time_to_solution_sec": 2655.870691988617
+    }
+  },
+  "definitions": {
+    "3.78s_sparse_chain": "Single forward pass (PolyFilterEngine init + 1 prop on 512 users) on full Amazon-Book (52,643 users, 91,599 items) in E7.",
+    "704MB_peak_gpu": "torch.cuda.max_memory_allocated() during E7 sparse_chain benchmark on Amazon-Book.",
+    "spark_java11_note": "PySpark 4.2.1 failed with JAVA_GATEWAY_EXITED because system only has OpenJDK 11 (requires Java 17+)."
+  }
+}

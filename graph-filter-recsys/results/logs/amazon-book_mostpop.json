@@ -1,0 +1,9 @@
+{
+  "dataset": "amazon-book",
+  "method": "mostpop",
+  "device": "cuda",
+  "wall_sec": 49.38865119218826,
+  "rss_gb": 0.7564430236816406,
+  "timestamp": "2026-11-30 13:18:55",
+  "git_hash": "nogit"
+}

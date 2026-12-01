@@ -1,0 +1,41 @@
+seed: 2026
+K: 20
+device: auto            # cuda if available, else cpu
+mem_budget_gb: 0.5      # keep RAM/VRAM footprint minimal on shared server
+groups:
+  user: 3
+  item: 3
+rescale_spectrum: true
+ig_tail_cov_ratio: 0.95 # TailCov_val(IG) >= 0.95 * TailCov_val(GlobalPoly)
+grid:
+  alpha: [0.0, 0.2, 0.4, 0.5, 0.6, 0.8, 1.0]
+  c2: [0.0, 0.1, 0.3, 0.5, 1.0]
+  c3: [0.0, 0.1, 0.3]
+  gamma: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6]
+turbo_cf:
+  s: [0.5, 0.7, 1.0, 1.5, 2.0]
+  alpha: [0.5, 0.6]
+  c2: [0.0, 0.3, 0.5]
+  c3: [0.0, 0.1]
+search: grid            # grid | random
+n_trials: 150
+lightgcn:
+  layers: 3
+  dim: 64
+  lr: 2.0e-3            # scaled 2x with batch_size=4096 (vs 1e-3 / 2048 in original paper)
+  l2: 1.0e-4
+  batch: 4096
+  eval_every: 5
+  patience: 10
+  max_epochs: 300
+  time_budget_sec:
+    gowalla: 900
+    yelp2018: 900
+    amazon-book: 1800
+  seeds:
+    gowalla: [2026, 2027, 2028]
+    yelp2018: [2026, 2027, 2028]
+    amazon-book: [2026]
+bootstrap:
+  n: 1000
+a6_seeds: [2026, 2027, 2028, 2029, 2030]

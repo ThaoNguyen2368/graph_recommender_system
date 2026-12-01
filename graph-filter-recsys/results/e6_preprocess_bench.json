@@ -1,0 +1,194 @@
+{
+  "1M": {
+    "pandas": {
+      "status": "ok",
+      "median_sec": 0.9454307239502668,
+      "peak_rss_gb": 0.160980224609375,
+      "rows": 479142,
+      "runs": [
+        {
+          "wall_sec": 1.045795500278473,
+          "rss_gb": 0.133270263671875,
+          "rows": 479142,
+          "peak_rss_gb": 0.15130996704101562,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 0.6922169160097837,
+          "rss_gb": 0.13360595703125,
+          "rows": 479142,
+          "peak_rss_gb": 0.160980224609375,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 0.9454307239502668,
+          "rss_gb": 0.133392333984375,
+          "rows": 479142,
+          "peak_rss_gb": 0.16043472290039062,
+          "status": "ok"
+        }
+      ]
+    },
+    "polars": {
+      "status": "ok",
+      "median_sec": 0.3542933166027069,
+      "peak_rss_gb": 0.25182342529296875,
+      "rows": 479142,
+      "runs": [
+        {
+          "wall_sec": 0.6556053943932056,
+          "rss_gb": 0.23502349853515625,
+          "rows": 479142,
+          "peak_rss_gb": 0.23502349853515625,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 0.34462563320994377,
+          "rss_gb": 0.25182342529296875,
+          "rows": 479142,
+          "peak_rss_gb": 0.25182342529296875,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 0.3542933166027069,
+          "rss_gb": 0.222808837890625,
+          "rows": 479142,
+          "peak_rss_gb": 0.222808837890625,
+          "status": "ok"
+        }
+      ]
+    },
+    "spark": {
+      "status": "failed",
+      "error": "initialized(self, gateway=gateway, conf=conf)\n  File \"/home/fit03/big/venv/lib/python3.10/site-packages/pyspark/core/context.py\", line 463, in _ensure_initialized\n    SparkContext._gateway = gateway or launch_gateway(conf)\n  File \"/home/fit03/big/venv/lib/python3.10/site-packages/pyspark/java_gateway.py\", line 111, in launch_gateway\n    raise PySparkRuntimeError(\npyspark.errors.exceptions.base.PySparkRuntimeError: [JAVA_GATEWAY_EXITED] Java gateway process exited before sending its port number.\n"
+    }
+  },
+  "5M": {
+    "pandas": {
+      "status": "ok",
+      "median_sec": 19.78750767558813,
+      "peak_rss_gb": 0.4111976623535156,
+      "rows": 2446207,
+      "runs": [
+        {
+          "wall_sec": 18.54243148677051,
+          "rss_gb": 0.22633743286132812,
+          "rows": 2446207,
+          "peak_rss_gb": 0.4111976623535156,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 19.78750767558813,
+          "rss_gb": 0.22578811645507812,
+          "rows": 2446207,
+          "peak_rss_gb": 0.4102745056152344,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 28.239178135991096,
+          "rss_gb": 0.22578811645507812,
+          "rows": 2446207,
+          "peak_rss_gb": 0.41062164306640625,
+          "status": "ok"
+        }
+      ]
+    },
+    "polars": {
+      "status": "ok",
+      "median_sec": 0.838579386472702,
+      "peak_rss_gb": 0.5964736938476562,
+      "rows": 2446207,
+      "runs": [
+        {
+          "wall_sec": 0.7901214212179184,
+          "rss_gb": 0.5897712707519531,
+          "rows": 2446207,
+          "peak_rss_gb": 0.5897712707519531,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 0.8950157947838306,
+          "rss_gb": 0.5561981201171875,
+          "rows": 2446207,
+          "peak_rss_gb": 0.5561981201171875,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 0.838579386472702,
+          "rss_gb": 0.5964736938476562,
+          "rows": 2446207,
+          "peak_rss_gb": 0.5964736938476562,
+          "status": "ok"
+        }
+      ]
+    },
+    "spark": {
+      "status": "failed",
+      "error": "initialized(self, gateway=gateway, conf=conf)\n  File \"/home/fit03/big/venv/lib/python3.10/site-packages/pyspark/core/context.py\", line 463, in _ensure_initialized\n    SparkContext._gateway = gateway or launch_gateway(conf)\n  File \"/home/fit03/big/venv/lib/python3.10/site-packages/pyspark/java_gateway.py\", line 111, in launch_gateway\n    raise PySparkRuntimeError(\npyspark.errors.exceptions.base.PySparkRuntimeError: [JAVA_GATEWAY_EXITED] Java gateway process exited before sending its port number.\n"
+    }
+  },
+  "10M": {
+    "pandas": {
+      "status": "ok",
+      "median_sec": 42.3129924479872,
+      "peak_rss_gb": 0.7023773193359375,
+      "rows": 4940808,
+      "runs": [
+        {
+          "wall_sec": 42.3129924479872,
+          "rss_gb": 0.3165016174316406,
+          "rows": 4940808,
+          "peak_rss_gb": 0.7023773193359375,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 64.60806320421398,
+          "rss_gb": 0.3162727355957031,
+          "rows": 4940808,
+          "peak_rss_gb": 0.7016677856445312,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 39.77229971066117,
+          "rss_gb": 0.3163185119628906,
+          "rows": 4940808,
+          "peak_rss_gb": 0.7014923095703125,
+          "status": "ok"
+        }
+      ]
+    },
+    "polars": {
+      "status": "ok",
+      "median_sec": 1.4231167938560247,
+      "peak_rss_gb": 0.9149818420410156,
+      "rows": 4940808,
+      "runs": [
+        {
+          "wall_sec": 1.4137861244380474,
+          "rss_gb": 0.722198486328125,
+          "rows": 4940808,
+          "peak_rss_gb": 0.8716316223144531,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 1.4231167938560247,
+          "rss_gb": 0.6990089416503906,
+          "rows": 4940808,
+          "peak_rss_gb": 0.9149818420410156,
+          "status": "ok"
+        },
+        {
+          "wall_sec": 1.5018684174865484,
+          "rss_gb": 0.656402587890625,
+          "rows": 4940808,
+          "peak_rss_gb": 0.8734283447265625,
+          "status": "ok"
+        }
+      ]
+    },
+    "spark": {
+      "status": "failed",
+      "error": "initialized(self, gateway=gateway, conf=conf)\n  File \"/home/fit03/big/venv/lib/python3.10/site-packages/pyspark/core/context.py\", line 463, in _ensure_initialized\n    SparkContext._gateway = gateway or launch_gateway(conf)\n  File \"/home/fit03/big/venv/lib/python3.10/site-packages/pyspark/java_gateway.py\", line 111, in launch_gateway\n    raise PySparkRuntimeError(\npyspark.errors.exceptions.base.PySparkRuntimeError: [JAVA_GATEWAY_EXITED] Java gateway process exited before sending its port number.\n"
+    }
+  }
+}

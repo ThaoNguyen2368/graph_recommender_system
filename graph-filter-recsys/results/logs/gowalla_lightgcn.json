@@ -1,0 +1,9 @@
+{
+  "dataset": "gowalla",
+  "method": "lightgcn",
+  "device": "cuda",
+  "wall_sec": 5425.654376283288,
+  "rss_gb": 1.1108207702636719,
+  "timestamp": "2026-12-01 10:24:15",
+  "git_hash": "nogit"
+}

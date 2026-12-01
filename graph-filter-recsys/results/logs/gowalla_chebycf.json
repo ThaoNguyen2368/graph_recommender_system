@@ -1,0 +1,9 @@
+{
+  "dataset": "gowalla",
+  "method": "chebycf",
+  "device": "cuda",
+  "wall_sec": 206.55599472112954,
+  "rss_gb": 0.9457817077636719,
+  "timestamp": "2026-12-01 03:27:14",
+  "git_hash": "nogit"
+}
