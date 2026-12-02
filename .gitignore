@@ -16,3 +16,7 @@ graph-filter-recsys/results/logs/*.log
 *.zip
 *.part
 
+
+graph-filter-recsys/report/
+graph-filter-recsys/paper/draft_vi.md
+graph-filter-recsys/paper/paper_vi.md
