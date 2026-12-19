@@ -3,7 +3,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 export PYTHONPATH="."
-PY="${PYTHON:-/home/fit03/big/venv/bin/python}"
+PY="${PYTHON:-python3}"
 
 # 1. Self-tests and unit tests
 $PY scripts/selftest.py

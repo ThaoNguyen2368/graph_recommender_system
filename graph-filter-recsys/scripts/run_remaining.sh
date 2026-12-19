@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd /home/fit03/big/graph-filter-recsys
+cd "$(dirname "$0")/.."
 export PYTHONPATH=.
-PY="/home/fit03/big/venv/bin/python"
+PY="${PYTHON:-python3}"
 
 echo "=== [1/7] Amazon-Book: A6 (5 seeds) + Bootstrap ==="
 $PY -u scripts/run_a6_and_bootstrap.py --dataset amazon-book --search random
